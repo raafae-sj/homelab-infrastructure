@@ -5,6 +5,7 @@ Documentation for my personal homelab: a Dell OptiPlex 3060 Micro running Proxmo
 ## Hardware
 - Dell OptiPlex 3060 Micro (Intel Core i5-8500T, 8 GB RAM)
 - TP-Link TL-SG108E managed switch
+- Patch panel
 - External storage
 
 ## What runs on it
